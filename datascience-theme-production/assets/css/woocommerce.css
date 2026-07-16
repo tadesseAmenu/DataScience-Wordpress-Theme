@@ -1,0 +1,119 @@
+/**
+ * WooCommerce Custom Override Styles
+ */
+
+:root {
+    --primary: #1a56db;
+    --primary-dark: #1e40af;
+    --secondary: #f97316;
+    --secondary-dark: #ea580c;
+    --text-dark: #0f172a;
+    --text-gray: #475569;
+    --border: #e2e8f0;
+    --light-bg: #f8fafc;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+}
+
+/* Shop Catalogue Wrapper */
+.woo-main {
+    padding: 60px 0;
+}
+
+/* Products Cards */
+.woocommerce ul.products li.product {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--shadow-sm);
+}
+
+.woocommerce ul.products li.product:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(26, 86, 219, 0.2);
+}
+
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 12px 0 8px 0;
+    line-height: 1.4;
+}
+
+.woocommerce ul.products li.product .price {
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 14px;
+    display: block;
+}
+
+/* Buttons */
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit {
+    background: var(--primary);
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 10px 20px;
+    border-radius: var(--radius-sm);
+    border: none;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce input.button:hover,
+.woocommerce #respond input#submit:hover {
+    background: var(--primary-dark);
+    color: #ffffff;
+}
+
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt {
+    background: var(--secondary);
+}
+
+.woocommerce a.button.alt:hover,
+.woocommerce button.button.alt:hover,
+.woocommerce input.button.alt:hover {
+    background: var(--secondary-dark);
+}
+
+/* Quantity Field */
+.woocommerce .quantity .qty {
+    width: 60px;
+    height: 38px;
+    padding: 0 5px;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+}
+
+/* Mini Cart */
+.woocommerce-mini-cart__total {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+    margin: 15px 0;
+    font-weight: 700;
+}
